@@ -1,0 +1,6 @@
+{
+  "name": "PC Erwin Supervision Dashboard",
+  "description": "Supervised agent pipeline coordination and human decision queue for software tasks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
